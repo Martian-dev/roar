@@ -1,0 +1,12 @@
+[package]
+name = "roar"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Local streaming dictation for long thoughts"
+
+[dependencies]
+anyhow = "1"
+cpal = "0.16"
+hound = "3.5"
+sherpa-onnx = { version = "=2.0.4", default-features = false, features = ["shared"] }
